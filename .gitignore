@@ -1,0 +1,8 @@
+*
+!*/
+!*.cpp
+!*.c
+!*.hpp
+!*.h
+!.gitignore
+!README.md
